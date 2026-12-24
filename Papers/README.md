@@ -1,0 +1,1 @@
+THe collision papers in this folder are were generated written using AI after extensive discussions with GPT-6, 6.2 and 6.3. The weaker bound was obtained on November 11 and is very similar to the recent paper by Ding et al. (see [here](https://arxiv.org/pdf/2612.37740)), while the stronger bound was obtained on December 21.
